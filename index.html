@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Elegance Jewels</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins&display=swap" rel="stylesheet">
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        h1, h2 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .navbar {
+            background: #1f1f2e;
+        }
+
+        .navbar-brand, .nav-link {
+            color: #f0c38e !important;
+            font-weight: 500;
+        }
+
+        .nav-link:hover {
+            color: #f1a99b !important;
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        .hero {
+            background:
+            linear-gradient(
+                rgba(0, 0, 0, 0.55),
+                rgba(0, 0, 0, 0.55)
+                ),
+                url("Home-bg.jpeg");
+                 background-size: cover;
+                 background-position: center;
+                 background-repeat: no-repeat;
+                 min-height: 100vh;
+                 display: flex;
+                 align-items: center;
+                 text-align: center;
+                 color: #f5e6c8;
+        } 
+        
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: #f0c38e;
+            text-shadow: 0 4px 10px rgba(0,0,0,0.6);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: #ffffff;
+            margin-bottom: 30px;
+        }
+
+            
+        .btn-gold {
+            background: linear-gradient(135deg, #f0c38e, #f1a99b);
+            color: #1f1f2e;
+            padding: 12px 30px;
+            font-weight: 600;
+            border-radius: 30px;
+            border: none;
+        } 
+
+        .btn-gold:hover {
+            background: #ffffff;
+            color: #312c51;
+        }
+
+.best-sellers {
+    background: linear-gradient(to bottom, #fdf6ee, #f5e6c8);
+}
+
+.best-sellers h2 {
+    font-family: 'Playfair Display', serif;
+    color: #312c51;
+    font-weight: 700;
+}
+
+.jewel-card {
+    background: #ffffff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+    transition: transform 0.4s ease;
+}
+
+.jewel-card:hover {
+    transform: translateY(-8px);
+}
+
+.jewel-card img {
+    height: 320px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.jewel-info {
+    padding: 20px;
+    text-align: center;
+}
+
+.jewel-info h5 {
+    font-family: 'Playfair Display', serif;
+    color: #312c51;
+    font-size: 1.3rem;
+    margin-bottom: 8px;
+}
+
+.jewel-info p {
+    color: #777;
+    font-size: 0.95rem;
+}
+
+.new-arrivals {
+    background: linear-gradient(to bottom, #f7e6df, #f3d6c9);
+}
+
+.new-arrivals h2 {
+    font-family: 'Playfair Display', serif;
+    color: #5a2c2c;
+    font-weight: 700;
+}
+
+.arrival-card {
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 45px rgba(0,0,0,0.15);
+}
+
+.arrival-card img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.arrival-text h3 {
+    font-family: 'Playfair Display', serif;
+    color: #7a3e3e;
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.arrival-text p {
+    color: #6d4b4b;
+    font-size: 1rem;
+    margin-bottom: 25px;
+    line-height: 1.7;
+}
+
+.btn-rose {
+    background: linear-gradient(135deg, #e6a8a1, #d48b7c);
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 30px;
+    font-weight: 600;
+}
+
+.btn-rose:hover {
+    background: #c97a6c;
+    color: white;
+}
+
+
+
+
+        .card {
+            border: none;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .price-box {
+            background: #312c51;
+            color: white;
+            padding: 30px;
+            border-radius: 12px;
+        }
+
+        .price-section {
+  background: #faf7f2;
+  padding: 60px 20px;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.section-title {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.section-subtitle {
+  color: #777;
+  margin-bottom: 40px;
+}
+
+.price-cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.price-card {
+  background: white;
+  width: 300px;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+  position: relative;
+}
+
+.price-card:hover {
+  transform: translateY(-10px);
+}
+
+.price-card h3 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.price {
+  font-size: 16px;
+  color: #555;
+}
+
+.price span {
+  display: block;
+  font-size: 28px;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+.details {
+  list-style: none;
+  padding: 0;
+  margin: 25px 0;
+  text-align: left;
+}
+
+.details li {
+  margin-bottom: 10px;
+  color: #444;
+}
+
+button {
+  background: black;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+/* Color Themes */
+.gold span { color: #c9a441; }
+.diamond span { color: #2b7cff; }
+.rose span { color: #c17c74; }
+
+.gold { border-top: 4px solid #c9a441; }
+.diamond { border-top: 4px solid #2b7cff; }
+.rose { border-top: 4px solid #c17c74; }
+
+/* Featured Card */
+.featured {
+  transform: scale(1.05);
+}
+
+.badge {
+  position: absolute;
+  top: -12px;
+  right: 20px;
+  background: gold;
+  color: black;
+  padding: 5px 12px;
+  font-size: 12px;
+  border-radius: 20px;
+}
+
+
+        footer {
+            background: #1f1f2e;
+            color: #f0c38e;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="#home">Elegance Jewels</a>
+        <button class="navbar-toggler bg-light" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#best">Best Sellers</a></li>
+                <li class="nav-item"><a class="nav-link" href="#new">New Arrival</a></li>
+                <li class="nav-item"><a class="nav-link" href="#price">Price</a></li>
+                <li class="nav-item"><a class="nav-link" href="#discount">Discounts</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="hero">
+    <div class="container text-center">
+        <h1 class="mb-4">Elegance Gold & Diamond Jewellery</h1>
+        <p class="mb-4">Crafted with elegance. Designed for royalty.</p>
+        <a href="#best" class="btn btn-gold btn-lg">Explore Collection</a>
+    </div>
+</section>
+
+<!-- BEST SELLERS -->
+<section id="best" class="best-sellers">
+    <div class="container">
+        <h2 class="text-center mb-5">Best Sellers</h2>
+
+        <div class="row g-4">
+
+            <!-- Ring -->
+            <div class="col-md-4">
+                <div class="jewel-card">
+                    <img src="diamond-necklace.jpeg" class="img-fluid" alt="Diamond Ring">
+                    <div class="jewel-info">
+                        <h5>Diamond Necklace</h5>
+                        <p>Gracefully crafted brilliance</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bangles -->
+            <div class="col-md-4">
+                <div class="jewel-card">
+                    <img src="gold-bangles.jpeg" class="img-fluid" alt="Gold Bangles">
+                    <div class="jewel-info">
+                        <h5>Gold Bangles</h5>
+                        <p>Royal elegance in every curve</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Necklace -->
+            <div class="col-md-4">
+                <div class="jewel-card">
+                    <img src="bridal-rings.jpeg" class="img-fluid" alt="Bridal Rings">
+                    <div class="jewel-info">
+                        <h5>Bridal Rings</h5>
+                        <p>Statement luxury collections</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- NEW ARRIVALS -->
+<section id="new" class="new-arrivals">
+    <div class="container">
+        <h2 class="text-center mb-5">New Arrivals</h2>
+
+        <div class="row align-items-center g-5">
+
+            <!-- Diamond Set -->
+            <div class="col-md-6">
+                <div class="arrival-card">
+                    <img src="Rose gold.jpeg" class="img-fluid" alt="Diamond Set">
+                </div>
+            </div>
+
+            <!-- Rose Gold Content -->
+            <div class="col-md-6">
+                <div class="arrival-text">
+                    <h3>Rose Gold Set</h3>
+                    <p>
+                        Discover our latest rose gold diamond collections,
+                        crafted for elegance, softness, and modern luxury.
+                        Perfect for celebrations and timeless beauty.
+                    </p>
+                    <a href="collections.html" class="btn btn-gold btn-lg">Explore Collection</a>
+
+                </div>
+            </div>
+
+        </div>
+
+        <div class="row align-items-center g-5 mt-5 flex-md-row-reverse">
+
+            <!-- Rose Gold Jewellery -->
+            <div class="col-md-6">
+                <div class="arrival-card">
+                    <img src="Diamond set.jpeg" class="img-fluid" alt="Rose Gold Jewellery">
+                </div>
+            </div>
+
+            <!-- Diamond Content -->
+            <div class="col-md-6">
+                <div class="arrival-text">
+                    <h3> Diamond Elegance</h3>
+                    <p>
+                        A soft blend of rose gold and diamonds,
+                        designed for daily luxury and graceful style.
+                    </p>
+                    <button class="btn btn-rose">View Details</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<section class="price-section">
+  <h2 class="section-title">Our Pricing</h2>
+  <p class="section-subtitle">Timeless jewellery crafted with purity & trust</p>
+
+  <div class="price-cards">
+
+    <!-- Gold Card -->
+    <div class="price-card gold">
+      <h3>Gold Collection</h3>
+      <p class="price">Starting from <span>₹29,999</span></p>
+
+      <ul class="details">
+        <li>✔ Hallmarked Gold</li>
+        <li>✔ 22K / 24K Purity</li>
+        <li>✔ Certified Jewellery</li>
+      </ul>
+
+      <a href="collections.html" class="btn btn-gold btn-lg">Explore Collection</a>
+
+    </div>
+
+    <!-- Diamond Card -->
+    <div class="price-card diamond featured">
+      <span class="badge">Most Popular</span>
+      <h3>Diamond Collection</h3>
+      <p class="price">Starting from <span>₹59,999</span></p>
+
+      <ul class="details">
+        <li>✔ IGI Certified Diamonds</li>
+        <li>✔ Ethically Sourced</li>
+        <li>✔ Premium Finish</li>
+      </ul>
+
+      <a href="collections.html" class="btn btn-gold btn-lg">Explore Collection</a>
+
+    </div>
+
+    <!-- Rose Gold Card -->
+    <div class="price-card rose">
+      <h3>Rose Gold Collection</h3>
+      <p class="price">Starting from <span>₹39,999</span></p>
+
+      <ul class="details">
+        <li>✔ Contemporary Designs</li>
+        <li>✔ Hallmarked Gold</li>
+        <li>✔ Certified Jewellery</li>
+      </ul>
+
+      <a href="collections.html" class="btn btn-gold btn-lg">Explore Collection</a>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- DISCOUNT -->
+<section id="discount" style="background:#f8f8f8">
+    <div class="container text-center">
+        <h2 class="mb-4">Exclusive Discounts</h2>
+        <p>Flat 20% off on festive collections</p>
+        <a href="order.html" class="btn btn-gold">Order Now</a>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <div class="container">
+        <h2 class="text-center mb-4">About Us</h2>
+        <p class="text-center">
+            At Elegance Jewels, we believe jewellery is more than an accessory — it is a reflection of timeless beauty, heritage, and emotion. Our collections are thoughtfully crafted using hallmarked gold, certified diamonds, and contemporary rose gold designs, ensuring unmatched quality and trust.<br>
+
+With a passion for excellence and an eye for detail, we blend traditional craftsmanship with modern elegance, creating pieces that celebrate life’s most precious moments. From everyday grace to grand celebrations, each design embodies luxury, purity, and sophistication.<br><br>
+
+Trusted by generations and inspired by royalty, Elegance Jewels is committed to offering certified jewellery, transparent pricing, and exceptional customer experience — because every jewel deserves to shine as beautifully as you do.
+        </p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © 2025 Elegance Jewels | Crafted with Love
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
